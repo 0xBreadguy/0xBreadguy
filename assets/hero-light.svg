@@ -83,12 +83,12 @@
 
     <!-- Editorial greeting and bio -->
     <text class="greeting" x="46" y="156">Hi, I'm <tspan class="greeting-em">Bread.</tspan></text>
-    <text class="deck" x="46" y="185">I build local-first tools, Zig graphics engines, and agent</text>
-    <text class="deck" x="46" y="206">infrastructure — and explain how complex tech works.</text>
+    <text class="deck" x="46" y="185">I build what comes to mind — figure out the product first,</text>
+    <text class="deck" x="46" y="206">then work through the underlying structure with my agents.</text>
 
     <!-- Hairline footer inside left column -->
     <line x1="46" y1="234" x2="466" y2="234" stroke="#e2e4da" stroke-width="1"/>
-    <text class="meta" x="46" y="256">ZIG · RUST · TYPESCRIPT · PYTHON · QML</text>
+    <text class="meta" x="46" y="256">PRODUCT FIRST  ·  BUILT WITH AGENTS</text>
 
     <!-- Right-side ASCII Bread portrait -->
     <g class="portrait ascii" aria-hidden="true">
