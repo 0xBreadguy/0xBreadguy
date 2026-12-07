@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="288" viewBox="0 0 880 288" role="img" aria-label="BREAD — 0xBreadguy on GitHub">
+  <title>BREAD — 0xBreadguy</title>
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="878" height="286" rx="13"/>
+    </clipPath>
+  </defs>
+  <style>
+    .eyebrow {
+      font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 1.6px;
+      fill: #687364;
+    }
+    .greeting {
+      font-family: Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif;
+      font-size: 24px;
+      font-weight: 400;
+      fill: #26372c;
+      letter-spacing: -0.2px;
+    }
+    .greeting-em {
+      font-style: italic;
+    }
+    .deck {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 14.5px;
+      font-weight: 400;
+      fill: #555f52;
+    }
+    .meta {
+      font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 0.7px;
+      fill: #8f958b;
+    }
+    .ascii text {
+      font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+      font-size: 8.9px;
+      font-weight: 500;
+      white-space: pre;
+    }
+    .t1 { fill: #8f958b; opacity: 0.56; }
+    .t2 { fill: #555f52; opacity: 0.82; }
+    .t3 { fill: #26372c; opacity: 0.96; }
+    .wm-shadow { fill: #c8cdc2; }
+    .wm-front { fill: #26372c; }
+    .dot {
+      fill: #a8762d;
+      animation: pulse 4.6s ease-in-out infinite;
+    }
+    .portrait {
+      animation: breath 6.4s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.95; }
+      50% { opacity: 0.45; }
+    }
+    @keyframes breath {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .dot, .portrait { animation: none; }
+    }
+  </style>
+
+  <!-- Card frame -->
+  <rect x="0.5" y="0.5" width="879" height="287" rx="14" fill="#f7f6f1" stroke="#d8dbd0" stroke-width="1"/>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Subtle left-column editorial copy -->
+    <circle class="dot" cx="50" cy="44" r="3.4"/>
+    <text class="eyebrow" x="64" y="48">0XBREADGUY  ·  BREAD.BUILD</text>
+
+    <!-- Exact pixel-block BREAD wordmark -->
+    <g transform="translate(46, 68) scale(0.76)">
+      <g class="wm-shadow" transform="translate(8, 8)"><rect x="0" y="0" width="10" height="10" rx="1.2"/><rect x="10" y="0" width="10" height="10" rx="1.2"/><rect x="20" y="0" width="10" height="10" rx="1.2"/><rect x="30" y="0" width="10" height="10" rx="1.2"/><rect x="0" y="10" width="10" height="10" rx="1.2"/><rect x="40" y="10" width="10" height="10" rx="1.2"/><rect x="0" y="20" width="10" height="10" rx="1.2"/><rect x="10" y="20" width="10" height="10" rx="1.2"/><rect x="20" y="20" width="10" height="10" rx="1.2"/><rect x="30" y="20" width="10" height="10" rx="1.2"/><rect x="0" y="30" width="10" height="10" rx="1.2"/><rect x="40" y="30" width="10" height="10" rx="1.2"/><rect x="0" y="40" width="10" height="10" rx="1.2"/><rect x="10" y="40" width="10" height="10" rx="1.2"/><rect x="20" y="40" width="10" height="10" rx="1.2"/><rect x="30" y="40" width="10" height="10" rx="1.2"/><rect x="60" y="0" width="10" height="10" rx="1.2"/><rect x="70" y="0" width="10" height="10" rx="1.2"/><rect x="80" y="0" width="10" height="10" rx="1.2"/><rect x="90" y="0" width="10" height="10" rx="1.2"/><rect x="60" y="10" width="10" height="10" rx="1.2"/><rect x="100" y="10" width="10" height="10" rx="1.2"/><rect x="60" y="20" width="10" height="10" rx="1.2"/><rect x="70" y="20" width="10" height="10" rx="1.2"/><rect x="80" y="20" width="10" height="10" rx="1.2"/><rect x="90" y="20" width="10" height="10" rx="1.2"/><rect x="60" y="30" width="10" height="10" rx="1.2"/><rect x="80" y="30" width="10" height="10" rx="1.2"/><rect x="60" y="40" width="10" height="10" rx="1.2"/><rect x="90" y="40" width="10" height="10" rx="1.2"/><rect x="120" y="0" width="10" height="10" rx="1.2"/><rect x="130" y="0" width="10" height="10" rx="1.2"/><rect x="140" y="0" width="10" height="10" rx="1.2"/><rect x="150" y="0" width="10" height="10" rx="1.2"/><rect x="160" y="0" width="10" height="10" rx="1.2"/><rect x="120" y="10" width="10" height="10" rx="1.2"/><rect x="120" y="20" width="10" height="10" rx="1.2"/><rect x="130" y="20" width="10" height="10" rx="1.2"/><rect x="140" y="20" width="10" height="10" rx="1.2"/><rect x="150" y="20" width="10" height="10" rx="1.2"/><rect x="120" y="30" width="10" height="10" rx="1.2"/><rect x="120" y="40" width="10" height="10" rx="1.2"/><rect x="130" y="40" width="10" height="10" rx="1.2"/><rect x="140" y="40" width="10" height="10" rx="1.2"/><rect x="150" y="40" width="10" height="10" rx="1.2"/><rect x="160" y="40" width="10" height="10" rx="1.2"/><rect x="190" y="0" width="10" height="10" rx="1.2"/><rect x="200" y="0" width="10" height="10" rx="1.2"/><rect x="210" y="0" width="10" height="10" rx="1.2"/><rect x="180" y="10" width="10" height="10" rx="1.2"/><rect x="220" y="10" width="10" height="10" rx="1.2"/><rect x="180" y="20" width="10" height="10" rx="1.2"/><rect x="190" y="20" width="10" height="10" rx="1.2"/><rect x="200" y="20" width="10" height="10" rx="1.2"/><rect x="210" y="20" width="10" height="10" rx="1.2"/><rect x="220" y="20" width="10" height="10" rx="1.2"/><rect x="180" y="30" width="10" height="10" rx="1.2"/><rect x="220" y="30" width="10" height="10" rx="1.2"/><rect x="180" y="40" width="10" height="10" rx="1.2"/><rect x="220" y="40" width="10" height="10" rx="1.2"/><rect x="240" y="0" width="10" height="10" rx="1.2"/><rect x="250" y="0" width="10" height="10" rx="1.2"/><rect x="260" y="0" width="10" height="10" rx="1.2"/><rect x="270" y="0" width="10" height="10" rx="1.2"/><rect x="240" y="10" width="10" height="10" rx="1.2"/><rect x="280" y="10" width="10" height="10" rx="1.2"/><rect x="240" y="20" width="10" height="10" rx="1.2"/><rect x="280" y="20" width="10" height="10" rx="1.2"/><rect x="240" y="30" width="10" height="10" rx="1.2"/><rect x="280" y="30" width="10" height="10" rx="1.2"/><rect x="240" y="40" width="10" height="10" rx="1.2"/><rect x="250" y="40" width="10" height="10" rx="1.2"/><rect x="260" y="40" width="10" height="10" rx="1.2"/><rect x="270" y="40" width="10" height="10" rx="1.2"/></g>
+      <g class="wm-front"><rect x="0" y="0" width="10" height="10" rx="1.2"/><rect x="10" y="0" width="10" height="10" rx="1.2"/><rect x="20" y="0" width="10" height="10" rx="1.2"/><rect x="30" y="0" width="10" height="10" rx="1.2"/><rect x="0" y="10" width="10" height="10" rx="1.2"/><rect x="40" y="10" width="10" height="10" rx="1.2"/><rect x="0" y="20" width="10" height="10" rx="1.2"/><rect x="10" y="20" width="10" height="10" rx="1.2"/><rect x="20" y="20" width="10" height="10" rx="1.2"/><rect x="30" y="20" width="10" height="10" rx="1.2"/><rect x="0" y="30" width="10" height="10" rx="1.2"/><rect x="40" y="30" width="10" height="10" rx="1.2"/><rect x="0" y="40" width="10" height="10" rx="1.2"/><rect x="10" y="40" width="10" height="10" rx="1.2"/><rect x="20" y="40" width="10" height="10" rx="1.2"/><rect x="30" y="40" width="10" height="10" rx="1.2"/><rect x="60" y="0" width="10" height="10" rx="1.2"/><rect x="70" y="0" width="10" height="10" rx="1.2"/><rect x="80" y="0" width="10" height="10" rx="1.2"/><rect x="90" y="0" width="10" height="10" rx="1.2"/><rect x="60" y="10" width="10" height="10" rx="1.2"/><rect x="100" y="10" width="10" height="10" rx="1.2"/><rect x="60" y="20" width="10" height="10" rx="1.2"/><rect x="70" y="20" width="10" height="10" rx="1.2"/><rect x="80" y="20" width="10" height="10" rx="1.2"/><rect x="90" y="20" width="10" height="10" rx="1.2"/><rect x="60" y="30" width="10" height="10" rx="1.2"/><rect x="80" y="30" width="10" height="10" rx="1.2"/><rect x="60" y="40" width="10" height="10" rx="1.2"/><rect x="90" y="40" width="10" height="10" rx="1.2"/><rect x="120" y="0" width="10" height="10" rx="1.2"/><rect x="130" y="0" width="10" height="10" rx="1.2"/><rect x="140" y="0" width="10" height="10" rx="1.2"/><rect x="150" y="0" width="10" height="10" rx="1.2"/><rect x="160" y="0" width="10" height="10" rx="1.2"/><rect x="120" y="10" width="10" height="10" rx="1.2"/><rect x="120" y="20" width="10" height="10" rx="1.2"/><rect x="130" y="20" width="10" height="10" rx="1.2"/><rect x="140" y="20" width="10" height="10" rx="1.2"/><rect x="150" y="20" width="10" height="10" rx="1.2"/><rect x="120" y="30" width="10" height="10" rx="1.2"/><rect x="120" y="40" width="10" height="10" rx="1.2"/><rect x="130" y="40" width="10" height="10" rx="1.2"/><rect x="140" y="40" width="10" height="10" rx="1.2"/><rect x="150" y="40" width="10" height="10" rx="1.2"/><rect x="160" y="40" width="10" height="10" rx="1.2"/><rect x="190" y="0" width="10" height="10" rx="1.2"/><rect x="200" y="0" width="10" height="10" rx="1.2"/><rect x="210" y="0" width="10" height="10" rx="1.2"/><rect x="180" y="10" width="10" height="10" rx="1.2"/><rect x="220" y="10" width="10" height="10" rx="1.2"/><rect x="180" y="20" width="10" height="10" rx="1.2"/><rect x="190" y="20" width="10" height="10" rx="1.2"/><rect x="200" y="20" width="10" height="10" rx="1.2"/><rect x="210" y="20" width="10" height="10" rx="1.2"/><rect x="220" y="20" width="10" height="10" rx="1.2"/><rect x="180" y="30" width="10" height="10" rx="1.2"/><rect x="220" y="30" width="10" height="10" rx="1.2"/><rect x="180" y="40" width="10" height="10" rx="1.2"/><rect x="220" y="40" width="10" height="10" rx="1.2"/><rect x="240" y="0" width="10" height="10" rx="1.2"/><rect x="250" y="0" width="10" height="10" rx="1.2"/><rect x="260" y="0" width="10" height="10" rx="1.2"/><rect x="270" y="0" width="10" height="10" rx="1.2"/><rect x="240" y="10" width="10" height="10" rx="1.2"/><rect x="280" y="10" width="10" height="10" rx="1.2"/><rect x="240" y="20" width="10" height="10" rx="1.2"/><rect x="280" y="20" width="10" height="10" rx="1.2"/><rect x="240" y="30" width="10" height="10" rx="1.2"/><rect x="280" y="30" width="10" height="10" rx="1.2"/><rect x="240" y="40" width="10" height="10" rx="1.2"/><rect x="250" y="40" width="10" height="10" rx="1.2"/><rect x="260" y="40" width="10" height="10" rx="1.2"/><rect x="270" y="40" width="10" height="10" rx="1.2"/></g>
+    </g>
+
+    <!-- Editorial greeting and bio -->
+    <text class="greeting" x="46" y="156">Hi, I'm <tspan class="greeting-em">Bread.</tspan></text>
+    <text class="deck" x="46" y="185">I build local-first tools, Zig graphics engines, and agent</text>
+    <text class="deck" x="46" y="206">infrastructure — and explain how complex tech works.</text>
+
+    <!-- Hairline footer inside left column -->
+    <line x1="46" y1="234" x2="466" y2="234" stroke="#e2e4da" stroke-width="1"/>
+    <text class="meta" x="46" y="256">ZIG · RUST · TYPESCRIPT · PYTHON · QML</text>
+
+    <!-- Right-side ASCII Bread portrait -->
+    <g class="portrait ascii" aria-hidden="true">
+      <text x="540" y="26.0" xml:space="preserve"><tspan>             </tspan><tspan class="t1">-+</tspan><tspan class="t2">YCISSSSFFFSS</tspan><tspan class="t3">A</tspan><tspan class="t2">SFFIICY</tspan><tspan class="t1">-.</tspan></text>
+      <text x="540" y="35.6" xml:space="preserve"><tspan>        </tspan><tspan class="t1">:</tspan><tspan class="t2">YIS</tspan><tspan class="t3">AA</tspan><tspan class="t2">SFIY</tspan><tspan class="t1">++++=::--=+--=+</tspan><tspan class="t2">YFSFFI</tspan><tspan class="t1">+.</tspan></text>
+      <text x="540" y="45.3" xml:space="preserve"><tspan>      </tspan><tspan class="t2">YS</tspan><tspan class="t3">A</tspan><tspan class="t2">SICY</tspan><tspan class="t1">+</tspan><tspan class="t2">YCIC</tspan><tspan class="t1">:</tspan><tspan>                  </tspan><tspan class="t1">:+</tspan><tspan class="t2">CFF</tspan><tspan class="t1">+</tspan></text>
+      <text x="540" y="55.0" xml:space="preserve"><tspan>    </tspan><tspan class="t2">C</tspan><tspan class="t3">AA</tspan><tspan class="t2">FCCYYIIC</tspan><tspan class="t1">=.</tspan><tspan>                        </tspan><tspan class="t1">=</tspan><tspan class="t2">FS</tspan><tspan class="t1">-</tspan></text>
+      <text x="540" y="64.6" xml:space="preserve"><tspan>  </tspan><tspan class="t1">.</tspan><tspan class="t3">A#</tspan><tspan class="t2">ICIICIFY</tspan><tspan class="t1">.</tspan><tspan>                             </tspan><tspan class="t1">=</tspan><tspan class="t3">#</tspan><tspan class="t2">Y</tspan></text>
+      <text x="540" y="74.3" xml:space="preserve"><tspan>  </tspan><tspan class="t3">#A</tspan><tspan class="t2">CIIICFF</tspan><tspan>                                 </tspan><tspan class="t1">:</tspan><tspan class="t3">@</tspan><tspan class="t1">-</tspan></text>
+      <text x="540" y="83.9" xml:space="preserve"><tspan> </tspan><tspan class="t2">Y</tspan><tspan class="t3">@</tspan><tspan class="t2">IIIIII</tspan><tspan class="t3">A</tspan><tspan>        </tspan><tspan class="t1">=</tspan><tspan class="t2">ISSIC</tspan><tspan class="t1">+</tspan><tspan>       </tspan><tspan class="t1">+</tspan><tspan class="t2">FS</tspan><tspan class="t3">A</tspan><tspan class="t2">FCY</tspan><tspan>      </tspan><tspan class="t2">FS</tspan></text>
+      <text x="540" y="93.5" xml:space="preserve"><tspan> </tspan><tspan class="t2">I</tspan><tspan class="t3">@</tspan><tspan class="t2">CIIIC</tspan><tspan class="t3">A</tspan><tspan class="t2">C</tspan><tspan>  </tspan><tspan class="t1">+++++</tspan><tspan class="t2">S</tspan><tspan class="t3">@@@@A</tspan><tspan class="t1">=</tspan><tspan class="t2">IF</tspan><tspan class="t1">+</tspan><tspan class="t2">YYY</tspan><tspan class="t1">+</tspan><tspan class="t3">A@@@@A</tspan><tspan class="t1">+</tspan><tspan class="t2">C</tspan><tspan class="t3">A</tspan><tspan>     </tspan><tspan class="t2">FS</tspan></text>
+      <text x="540" y="103.2" xml:space="preserve"><tspan> </tspan><tspan class="t1">.</tspan><tspan class="t3">@</tspan><tspan class="t2">SCIIIS</tspan><tspan class="t3">A</tspan><tspan>  </tspan><tspan class="t2">YCCC</tspan><tspan class="t3">A@####@A</tspan><tspan class="t2">I</tspan><tspan class="t3">@</tspan><tspan class="t2">CYYY</tspan><tspan class="t3">A@####@#</tspan><tspan class="t2">I</tspan><tspan class="t3">@</tspan><tspan class="t1">:</tspan><tspan>   </tspan><tspan class="t1">+</tspan><tspan class="t3">@</tspan><tspan class="t1">-</tspan></text>
+      <text x="540" y="112.9" xml:space="preserve"><tspan>  </tspan><tspan class="t1">-</tspan><tspan class="t3">AA</tspan><tspan class="t2">IIIISS</tspan><tspan class="t1">-</tspan><tspan>    </tspan><tspan class="t1">:</tspan><tspan class="t3">A@@@@@@@</tspan><tspan class="t2">Y</tspan><tspan>     </tspan><tspan class="t3">A@@@@@@@</tspan><tspan class="t2">Y</tspan><tspan>  </tspan><tspan class="t1">.</tspan><tspan class="t2">I</tspan><tspan class="t3">A</tspan><tspan class="t1">-</tspan></text>
+      <text x="540" y="122.5" xml:space="preserve"><tspan>    </tspan><tspan class="t2">Y</tspan><tspan class="t3">#</tspan><tspan class="t2">FIFFF</tspan><tspan class="t3">#</tspan><tspan class="t1">+</tspan><tspan>     </tspan><tspan class="t1">+</tspan><tspan class="t2">IFFIY</tspan><tspan>        </tspan><tspan class="t1">=</tspan><tspan class="t2">CFFIY</tspan><tspan>   </tspan><tspan class="t1">:</tspan><tspan class="t3">@</tspan><tspan class="t2">C</tspan></text>
+      <text x="540" y="132.2" xml:space="preserve"><tspan>     </tspan><tspan class="t3">@</tspan><tspan class="t2">FIIIC</tspan><tspan class="t3">#</tspan><tspan class="t1">:</tspan><tspan>   </tspan><tspan class="t1">.:</tspan><tspan>       </tspan><tspan class="t1">+</tspan><tspan class="t2">IIII</tspan><tspan class="t1">+</tspan><tspan>       </tspan><tspan class="t1">.</tspan><tspan>   </tspan><tspan class="t3">#</tspan><tspan class="t2">Y</tspan></text>
+      <text x="540" y="141.8" xml:space="preserve"><tspan>    </tspan><tspan class="t1">+</tspan><tspan class="t3">@</tspan><tspan class="t2">FCCCC</tspan><tspan class="t3">#</tspan><tspan class="t1">.</tspan><tspan>                             </tspan><tspan class="t3">#</tspan><tspan class="t2">S</tspan><tspan class="t1">.</tspan></text>
+      <text x="540" y="151.4" xml:space="preserve"><tspan>  </tspan><tspan class="t1">=</tspan><tspan class="t2">SI</tspan><tspan class="t3">#A</tspan><tspan class="t2">SSSS</tspan><tspan class="t3">#</tspan><tspan class="t2">I</tspan><tspan class="t1">=-:</tspan><tspan>                         </tspan><tspan class="t1">+</tspan><tspan class="t3">@</tspan><tspan class="t2">IIF</tspan></text>
+      <text x="540" y="161.1" xml:space="preserve"><tspan>  </tspan><tspan class="t3">A</tspan><tspan class="t2">S</tspan><tspan class="t1">.+</tspan><tspan class="t2">Y</tspan><tspan class="t1">++--:=+</tspan><tspan class="t2">YCCICY</tspan><tspan class="t1">=.</tspan><tspan>              </tspan><tspan class="t1">-</tspan><tspan class="t2">YCCCC</tspan><tspan class="t1">+</tspan><tspan> </tspan><tspan class="t1">-</tspan><tspan class="t3">@</tspan></text>
+      <text x="540" y="170.8" xml:space="preserve"><tspan>  </tspan><tspan class="t2">SS</tspan><tspan class="t1">-:::...</tspan><tspan>        </tspan><tspan class="t1">-</tspan><tspan class="t2">YCCY</tspan><tspan class="t1">=</tspan><tspan>       </tspan><tspan class="t1">.+</tspan><tspan class="t2">IIC</tspan><tspan class="t1">=:</tspan><tspan>     </tspan><tspan class="t1">-</tspan><tspan class="t3">A</tspan><tspan class="t1">+</tspan></text>
+      <text x="540" y="180.4" xml:space="preserve"><tspan> </tspan><tspan class="t1">-</tspan><tspan class="t3">@</tspan><tspan class="t1">-.-:-</tspan><tspan class="t2">YCCIIICY</tspan><tspan class="t1">+:</tspan><tspan>    </tspan><tspan class="t1">-</tspan><tspan class="t2">IIII</tspan><tspan class="t1">-</tspan><tspan>  </tspan><tspan class="t1">+</tspan><tspan class="t2">IIC</tspan><tspan class="t1">:</tspan><tspan>     </tspan><tspan class="t1">.:.</tspan><tspan>  </tspan><tspan class="t2">SS</tspan></text>
+      <text x="540" y="190.1" xml:space="preserve"><tspan>  </tspan><tspan class="t2">I</tspan><tspan class="t3">A</tspan><tspan class="t2">Y</tspan><tspan class="t1">:</tspan><tspan class="t2">F</tspan><tspan class="t3">#</tspan><tspan class="t2">FCYY</tspan><tspan class="t1">+</tspan><tspan class="t2">YYCIIFIC</tspan><tspan class="t1">.</tspan><tspan class="t2">I</tspan><tspan class="t3">#A</tspan><tspan class="t1">:-</tspan><tspan class="t2">IFFC</tspan><tspan class="t1">:</tspan><tspan class="t2">F</tspan><tspan class="t3">A</tspan><tspan class="t2">C</tspan><tspan> </tspan><tspan class="t1">=</tspan><tspan class="t2">YIFFF</tspan><tspan class="t3">#</tspan><tspan class="t2">CFS</tspan></text>
+      <text x="540" y="199.7" xml:space="preserve"><tspan>   </tspan><tspan class="t1">-</tspan><tspan class="t2">I</tspan><tspan class="t3">AA</tspan><tspan class="t1">+::</tspan><tspan>  </tspan><tspan class="t1">.-</tspan><tspan>     </tspan><tspan class="t1">-+=-</tspan><tspan class="t3">AA</tspan><tspan class="t2">F</tspan><tspan>  </tspan><tspan class="t1">:.</tspan><tspan> </tspan><tspan class="t1">-</tspan><tspan class="t3">##</tspan><tspan class="t2">I</tspan><tspan class="t1">-+-.</tspan><tspan>   </tspan><tspan class="t1">-</tspan><tspan class="t3">#</tspan><tspan class="t2">I</tspan></text>
+      <text x="540" y="209.3" xml:space="preserve"><tspan>    </tspan><tspan class="t2">FS</tspan><tspan class="t1">::-</tspan><tspan>    </tspan><tspan class="t2">FC</tspan><tspan>       </tspan><tspan class="t1">:</tspan><tspan class="t3">AAA</tspan><tspan>     </tspan><tspan class="t1">=</tspan><tspan class="t3">#A</tspan><tspan class="t2">F</tspan><tspan>    </tspan><tspan class="t1">:</tspan><tspan class="t2">F</tspan><tspan>  </tspan><tspan class="t1">.</tspan><tspan class="t3">#</tspan><tspan class="t2">Y</tspan></text>
+      <text x="540" y="219.0" xml:space="preserve"><tspan>  </tspan><tspan class="t1">+</tspan><tspan class="t3">A</tspan><tspan class="t2">S</tspan><tspan class="t1">:--:</tspan><tspan>     </tspan><tspan class="t3">A</tspan><tspan class="t2">C</tspan><tspan>       </tspan><tspan class="t2">S</tspan><tspan class="t3">AA</tspan><tspan>     </tspan><tspan class="t1">-</tspan><tspan class="t3">##</tspan><tspan class="t2">F</tspan><tspan>    </tspan><tspan class="t2">SI</tspan><tspan>   </tspan><tspan class="t1">:</tspan><tspan class="t3">A</tspan><tspan class="t2">I</tspan><tspan class="t1">=</tspan></text>
+      <text x="540" y="228.7" xml:space="preserve"><tspan class="t1">-</tspan><tspan class="t3">A</tspan><tspan class="t2">F</tspan><tspan class="t1">+.</tspan><tspan>         </tspan><tspan class="t2">SF</tspan><tspan>       </tspan><tspan class="t2">I</tspan><tspan class="t3">A</tspan><tspan class="t2">S</tspan><tspan>      </tspan><tspan class="t2">SSC</tspan><tspan>    </tspan><tspan class="t2">FI</tspan><tspan>     </tspan><tspan class="t1">-</tspan><tspan class="t2">IS</tspan><tspan class="t1">:</tspan></text>
+      <text x="540" y="238.3" xml:space="preserve"><tspan class="t3">@</tspan><tspan class="t2">F</tspan><tspan> </tspan><tspan class="t1">::</tspan><tspan>        </tspan><tspan class="t2">C</tspan><tspan class="t3">#</tspan><tspan class="t1">:</tspan><tspan>        </tspan><tspan class="t1">+:</tspan><tspan>      </tspan><tspan class="t1">-+.</tspan><tspan>  </tspan><tspan class="t1">.</tspan><tspan> </tspan><tspan class="t1">=</tspan><tspan class="t3">#</tspan><tspan class="t1">-</tspan><tspan>      </tspan><tspan class="t2">C</tspan><tspan class="t3">#</tspan></text>
+      <text x="540" y="248.0" xml:space="preserve"><tspan class="t2">CSY</tspan><tspan class="t1">==++=:</tspan><tspan>    </tspan><tspan class="t1">+</tspan><tspan class="t3">#</tspan><tspan class="t1">:</tspan><tspan>  </tspan><tspan class="t2">CF</tspan><tspan>                 </tspan><tspan class="t2">IF</tspan><tspan> </tspan><tspan class="t2">FF</tspan><tspan>  </tspan><tspan class="t1">:--+</tspan><tspan class="t3">A</tspan><tspan class="t2">C</tspan></text>
+      <text x="540" y="257.6" xml:space="preserve"><tspan> </tspan><tspan class="t3">#</tspan><tspan class="t2">C</tspan><tspan class="t1">.::-+</tspan><tspan class="t2">CC</tspan><tspan class="t1">-</tspan><tspan> </tspan><tspan class="t1">:</tspan><tspan class="t2">SF</tspan><tspan class="t1">-</tspan><tspan class="t2">CFC</tspan><tspan>                   </tspan><tspan class="t2">CS</tspan><tspan class="t1">+</tspan><tspan class="t3">#</tspan><tspan class="t2">YC</tspan><tspan class="t1">+.</tspan><tspan> </tspan><tspan class="t1">=</tspan><tspan class="t3">@</tspan></text>
+      <text x="540" y="267.3" xml:space="preserve"><tspan> </tspan><tspan class="t2">FFSFY</tspan><tspan class="t1">:</tspan><tspan>  </tspan><tspan class="t1">:</tspan><tspan class="t3">A</tspan><tspan class="t2">SSC</tspan><tspan class="t1">+</tspan><tspan class="t2">SI</tspan><tspan class="t1">-</tspan><tspan>                     </tspan><tspan class="t2">Y</tspan><tspan class="t3">#</tspan><tspan class="t2">S</tspan><tspan class="t1">==-+</tspan><tspan class="t2">IFF</tspan><tspan class="t1">.</tspan></text>
+      <text x="540" y="276.9" xml:space="preserve"><tspan>  </tspan><tspan class="t1">:</tspan><tspan class="t2">YIS</tspan><tspan class="t3">A</tspan><tspan class="t2">SYCF</tspan><tspan class="t1">=..=-</tspan><tspan> </tspan><tspan class="t1">.:.....</tspan><tspan>                </tspan><tspan class="t2">CFCFSFY</tspan><tspan class="t1">:</tspan></text>
+    </g>
+  </g>
+</svg>

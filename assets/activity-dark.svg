@@ -1,0 +1,271 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="218" viewBox="0 0 880 218" role="img" aria-label="2,087 GitHub contributions from Jun 2026 – Dec 2026">
+  <title>GitHub Activity — 2,087 contributions (Jun 2026 – Dec 2026)</title>
+  <style>
+    .eyebrow {
+      font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      fill: #96a091;
+    }
+    .total {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 15.5px;
+      font-weight: 600;
+      fill: #ecebe1;
+    }
+    .readout {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      fill: #b3baad;
+    }
+    .month {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 10.5px;
+      fill: #b3baad;
+    }
+    .weekday {
+      font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+      font-size: 9.5px;
+      fill: #7a8177;
+      dominant-baseline: middle;
+    }
+    .cell {
+      font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      text-anchor: middle;
+      dominant-baseline: middle;
+    }
+    .footer {
+      font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+      font-size: 10px;
+      fill: #7a8177;
+    }
+    .legend {
+      font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+      font-size: 10.5px;
+      fill: #7a8177;
+    }
+    .l0 { fill: #b3baad; opacity: 0.36; }
+    .l1 { fill: #ecebe1; opacity: 0.48; }
+    .l2 { fill: #ecebe1; opacity: 0.62; }
+    .l3 { fill: #ecebe1; opacity: 0.76; }
+    .l4 { fill: #ecebe1; opacity: 0.90; }
+    .l5 { fill: #d4a359; opacity: 1.00; font-weight: 700; }
+  </style>
+
+  <!-- Card frame -->
+  <rect x="0.5" y="0.5" width="879" height="217" rx="14" fill="#141c17" stroke="#2e3c33" stroke-width="1"/>
+
+  <!-- Header -->
+  <text class="eyebrow" x="34" y="32">LAST SIX MONTHS</text>
+  <text class="total" x="34" y="53">2,087 contributions</text>
+  <text class="readout" x="846" y="52" text-anchor="end">Busiest day: Fri, 13 Nov 2026 · 171 contributions</text>
+  <line x1="34" y1="66" x2="846" y2="66" stroke="#26332b" stroke-width="1"/>
+
+  <!-- Month headers -->
+    <text class="month" x="74.0" y="86" text-anchor="middle">Jun</text>
+    <text class="month" x="192.2" y="86" text-anchor="middle">Jul</text>
+    <text class="month" x="310.3" y="86" text-anchor="middle">Aug</text>
+    <text class="month" x="458.0" y="86" text-anchor="middle">Sep</text>
+    <text class="month" x="576.2" y="86" text-anchor="middle">Oct</text>
+    <text class="month" x="694.3" y="86" text-anchor="middle">Nov</text>
+    <text class="month" x="842.0" y="86" text-anchor="end">Dec</text>
+
+  <!-- Weekday ticks -->
+    <text class="weekday" x="34" y="116.2">Mon</text>
+    <text class="weekday" x="34" y="140.6">Wed</text>
+    <text class="weekday" x="34" y="165.0">Fri</text>
+
+  <!-- 27-week ASCII contribution matrix -->
+    <text class="cell l0" x="74.0" y="104.0">·</text>
+    <text class="cell l0" x="74.0" y="116.2">·</text>
+    <text class="cell l0" x="74.0" y="128.4">·</text>
+    <text class="cell l0" x="74.0" y="140.6">·</text>
+    <text class="cell l0" x="74.0" y="152.8">·</text>
+    <text class="cell l0" x="74.0" y="165.0">·</text>
+    <text class="cell l0" x="74.0" y="177.2">·</text>
+    <text class="cell l0" x="103.5" y="104.0">·</text>
+    <text class="cell l0" x="103.5" y="116.2">·</text>
+    <text class="cell l0" x="103.5" y="128.4">·</text>
+    <text class="cell l0" x="103.5" y="140.6">·</text>
+    <text class="cell l0" x="103.5" y="152.8">·</text>
+    <text class="cell l0" x="103.5" y="165.0">·</text>
+    <text class="cell l0" x="103.5" y="177.2">·</text>
+    <text class="cell l0" x="133.1" y="104.0">·</text>
+    <text class="cell l0" x="133.1" y="116.2">·</text>
+    <text class="cell l0" x="133.1" y="128.4">·</text>
+    <text class="cell l0" x="133.1" y="140.6">·</text>
+    <text class="cell l0" x="133.1" y="152.8">·</text>
+    <text class="cell l0" x="133.1" y="165.0">·</text>
+    <text class="cell l0" x="133.1" y="177.2">·</text>
+    <text class="cell l0" x="162.6" y="104.0">·</text>
+    <text class="cell l0" x="162.6" y="116.2">·</text>
+    <text class="cell l0" x="162.6" y="128.4">·</text>
+    <text class="cell l0" x="162.6" y="140.6">·</text>
+    <text class="cell l0" x="162.6" y="152.8">·</text>
+    <text class="cell l0" x="162.6" y="165.0">·</text>
+    <text class="cell l0" x="162.6" y="177.2">·</text>
+    <text class="cell l0" x="192.2" y="104.0">·</text>
+    <text class="cell l0" x="192.2" y="116.2">·</text>
+    <text class="cell l0" x="192.2" y="128.4">·</text>
+    <text class="cell l0" x="192.2" y="140.6">·</text>
+    <text class="cell l0" x="192.2" y="152.8">·</text>
+    <text class="cell l0" x="192.2" y="165.0">·</text>
+    <text class="cell l0" x="192.2" y="177.2">·</text>
+    <text class="cell l0" x="221.7" y="104.0">·</text>
+    <text class="cell l0" x="221.7" y="116.2">·</text>
+    <text class="cell l0" x="221.7" y="128.4">·</text>
+    <text class="cell l0" x="221.7" y="140.6">·</text>
+    <text class="cell l0" x="221.7" y="152.8">·</text>
+    <text class="cell l0" x="221.7" y="165.0">·</text>
+    <text class="cell l0" x="221.7" y="177.2">·</text>
+    <text class="cell l0" x="251.2" y="104.0">·</text>
+    <text class="cell l0" x="251.2" y="116.2">·</text>
+    <text class="cell l0" x="251.2" y="128.4">·</text>
+    <text class="cell l0" x="251.2" y="140.6">·</text>
+    <text class="cell l0" x="251.2" y="152.8">·</text>
+    <text class="cell l0" x="251.2" y="165.0">·</text>
+    <text class="cell l0" x="251.2" y="177.2">·</text>
+    <text class="cell l0" x="280.8" y="104.0">·</text>
+    <text class="cell l0" x="280.8" y="116.2">·</text>
+    <text class="cell l0" x="280.8" y="128.4">·</text>
+    <text class="cell l0" x="280.8" y="140.6">·</text>
+    <text class="cell l0" x="280.8" y="152.8">·</text>
+    <text class="cell l0" x="280.8" y="165.0">·</text>
+    <text class="cell l0" x="280.8" y="177.2">·</text>
+    <text class="cell l0" x="310.3" y="104.0">·</text>
+    <text class="cell l0" x="310.3" y="116.2">·</text>
+    <text class="cell l0" x="310.3" y="128.4">·</text>
+    <text class="cell l0" x="310.3" y="140.6">·</text>
+    <text class="cell l0" x="310.3" y="152.8">·</text>
+    <text class="cell l0" x="310.3" y="165.0">·</text>
+    <text class="cell l0" x="310.3" y="177.2">·</text>
+    <text class="cell l0" x="339.8" y="104.0">·</text>
+    <text class="cell l0" x="339.8" y="116.2">·</text>
+    <text class="cell l0" x="339.8" y="128.4">·</text>
+    <text class="cell l1" x="339.8" y="140.6">:</text>
+    <text class="cell l0" x="339.8" y="152.8">·</text>
+    <text class="cell l0" x="339.8" y="165.0">·</text>
+    <text class="cell l0" x="339.8" y="177.2">·</text>
+    <text class="cell l0" x="369.4" y="104.0">·</text>
+    <text class="cell l0" x="369.4" y="116.2">·</text>
+    <text class="cell l0" x="369.4" y="128.4">·</text>
+    <text class="cell l0" x="369.4" y="140.6">·</text>
+    <text class="cell l0" x="369.4" y="152.8">·</text>
+    <text class="cell l0" x="369.4" y="165.0">·</text>
+    <text class="cell l0" x="369.4" y="177.2">·</text>
+    <text class="cell l0" x="398.9" y="104.0">·</text>
+    <text class="cell l0" x="398.9" y="116.2">·</text>
+    <text class="cell l0" x="398.9" y="128.4">·</text>
+    <text class="cell l0" x="398.9" y="140.6">·</text>
+    <text class="cell l0" x="398.9" y="152.8">·</text>
+    <text class="cell l0" x="398.9" y="165.0">·</text>
+    <text class="cell l0" x="398.9" y="177.2">·</text>
+    <text class="cell l0" x="428.5" y="104.0">·</text>
+    <text class="cell l0" x="428.5" y="116.2">·</text>
+    <text class="cell l0" x="428.5" y="128.4">·</text>
+    <text class="cell l0" x="428.5" y="140.6">·</text>
+    <text class="cell l0" x="428.5" y="152.8">·</text>
+    <text class="cell l0" x="428.5" y="165.0">·</text>
+    <text class="cell l0" x="428.5" y="177.2">·</text>
+    <text class="cell l0" x="458.0" y="104.0">·</text>
+    <text class="cell l0" x="458.0" y="116.2">·</text>
+    <text class="cell l0" x="458.0" y="128.4">·</text>
+    <text class="cell l0" x="458.0" y="140.6">·</text>
+    <text class="cell l0" x="458.0" y="152.8">·</text>
+    <text class="cell l0" x="458.0" y="165.0">·</text>
+    <text class="cell l0" x="458.0" y="177.2">·</text>
+    <text class="cell l0" x="487.5" y="104.0">·</text>
+    <text class="cell l0" x="487.5" y="116.2">·</text>
+    <text class="cell l0" x="487.5" y="128.4">·</text>
+    <text class="cell l0" x="487.5" y="140.6">·</text>
+    <text class="cell l0" x="487.5" y="152.8">·</text>
+    <text class="cell l0" x="487.5" y="165.0">·</text>
+    <text class="cell l0" x="487.5" y="177.2">·</text>
+    <text class="cell l0" x="517.1" y="104.0">·</text>
+    <text class="cell l0" x="517.1" y="116.2">·</text>
+    <text class="cell l0" x="517.1" y="128.4">·</text>
+    <text class="cell l0" x="517.1" y="140.6">·</text>
+    <text class="cell l2" x="517.1" y="152.8">Y</text>
+    <text class="cell l0" x="517.1" y="165.0">·</text>
+    <text class="cell l0" x="517.1" y="177.2">·</text>
+    <text class="cell l0" x="546.6" y="104.0">·</text>
+    <text class="cell l0" x="546.6" y="116.2">·</text>
+    <text class="cell l0" x="546.6" y="128.4">·</text>
+    <text class="cell l0" x="546.6" y="140.6">·</text>
+    <text class="cell l0" x="546.6" y="152.8">·</text>
+    <text class="cell l0" x="546.6" y="165.0">·</text>
+    <text class="cell l0" x="546.6" y="177.2">·</text>
+    <text class="cell l0" x="576.2" y="104.0">·</text>
+    <text class="cell l0" x="576.2" y="116.2">·</text>
+    <text class="cell l0" x="576.2" y="128.4">·</text>
+    <text class="cell l0" x="576.2" y="140.6">·</text>
+    <text class="cell l0" x="576.2" y="152.8">·</text>
+    <text class="cell l0" x="576.2" y="165.0">·</text>
+    <text class="cell l0" x="576.2" y="177.2">·</text>
+    <text class="cell l0" x="605.7" y="104.0">·</text>
+    <text class="cell l0" x="605.7" y="116.2">·</text>
+    <text class="cell l1" x="605.7" y="128.4">:</text>
+    <text class="cell l0" x="605.7" y="140.6">·</text>
+    <text class="cell l0" x="605.7" y="152.8">·</text>
+    <text class="cell l0" x="605.7" y="165.0">·</text>
+    <text class="cell l0" x="605.7" y="177.2">·</text>
+    <text class="cell l0" x="635.2" y="104.0">·</text>
+    <text class="cell l0" x="635.2" y="116.2">·</text>
+    <text class="cell l0" x="635.2" y="128.4">·</text>
+    <text class="cell l3" x="635.2" y="140.6">I</text>
+    <text class="cell l0" x="635.2" y="152.8">·</text>
+    <text class="cell l0" x="635.2" y="165.0">·</text>
+    <text class="cell l0" x="635.2" y="177.2">·</text>
+    <text class="cell l0" x="664.8" y="104.0">·</text>
+    <text class="cell l0" x="664.8" y="116.2">·</text>
+    <text class="cell l0" x="664.8" y="128.4">·</text>
+    <text class="cell l4" x="664.8" y="140.6">F</text>
+    <text class="cell l3" x="664.8" y="152.8">I</text>
+    <text class="cell l3" x="664.8" y="165.0">C</text>
+    <text class="cell l4" x="664.8" y="177.2">S</text>
+    <text class="cell l5" x="694.3" y="104.0">@</text>
+    <text class="cell l5" x="694.3" y="116.2">#</text>
+    <text class="cell l5" x="694.3" y="128.4">A</text>
+    <text class="cell l5" x="694.3" y="140.6">A</text>
+    <text class="cell l4" x="694.3" y="152.8">A</text>
+    <text class="cell l3" x="694.3" y="165.0">I</text>
+    <text class="cell l5" x="694.3" y="177.2">A</text>
+    <text class="cell l3" x="723.8" y="104.0">I</text>
+    <text class="cell l4" x="723.8" y="116.2">F</text>
+    <text class="cell l2" x="723.8" y="128.4">Y</text>
+    <text class="cell l3" x="723.8" y="140.6">C</text>
+    <text class="cell l3" x="723.8" y="152.8">C</text>
+    <text class="cell l5" x="723.8" y="165.0">@</text>
+    <text class="cell l4" x="723.8" y="177.2">F</text>
+    <text class="cell l3" x="753.4" y="104.0">C</text>
+    <text class="cell l2" x="753.4" y="116.2">Y</text>
+    <text class="cell l3" x="753.4" y="128.4">F</text>
+    <text class="cell l2" x="753.4" y="140.6">=</text>
+    <text class="cell l2" x="753.4" y="152.8">Y</text>
+    <text class="cell l2" x="753.4" y="165.0">Y</text>
+    <text class="cell l5" x="753.4" y="177.2">A</text>
+    <text class="cell l4" x="782.9" y="104.0">S</text>
+    <text class="cell l3" x="782.9" y="116.2">C</text>
+    <text class="cell l3" x="782.9" y="128.4">I</text>
+    <text class="cell l3" x="782.9" y="140.6">C</text>
+    <text class="cell l5" x="782.9" y="152.8">#</text>
+    <text class="cell l3" x="782.9" y="165.0">Y</text>
+    <text class="cell l5" x="782.9" y="177.2">#</text>
+    <text class="cell l5" x="812.5" y="104.0">#</text>
+    <text class="cell l5" x="812.5" y="116.2">#</text>
+    <text class="cell l5" x="812.5" y="128.4">A</text>
+    <text class="cell l4" x="812.5" y="140.6">S</text>
+    <text class="cell l5" x="812.5" y="152.8">A</text>
+    <text class="cell l5" x="812.5" y="165.0">A</text>
+    <text class="cell l5" x="812.5" y="177.2">#</text>
+    <text class="cell l5" x="842.0" y="104.0">#</text>
+    <text class="cell l0" x="842.0" y="116.2">·</text>
+
+  <!-- Footer & ramp legend -->
+  <text class="footer" x="34" y="200">Jun 2026 – Dec 2026</text>
+  <text class="legend" x="846" y="200" text-anchor="end">Less  <tspan class="l0">·</tspan> <tspan class="l1">:</tspan> <tspan class="l1">-</tspan> <tspan class="l1">=</tspan> <tspan class="l2">+</tspan> <tspan class="l2">Y</tspan> <tspan class="l3">C</tspan> <tspan class="l3">I</tspan> <tspan class="l3">F</tspan> <tspan class="l4">S</tspan> <tspan class="l4">A</tspan> <tspan class="l5">#</tspan> <tspan class="l5">@</tspan>  More</text>
+</svg>
