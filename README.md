@@ -31,19 +31,3 @@
 | **[bread.build](https://github.com/0xBreadguy/bread.build)** | Personal site and searchable portfolio with a breathing ASCII portrait and Rapier 2D physics crumble. | `JS` `Rapier` `PixiJS` |
 
 <sup>Also on the web: <a href="https://dz-atlas.bread.build/">DoubleZero Atlas</a> &middot; <a href="https://howmanypolymarkets.bread.build/">How Many Polymarkets?</a> &middot; <a href="https://dprkaptcha.com/">DPRKaptcha</a></sup>
-
-### Recent activity
-
-<p align="center">
-  <a href="https://bread.build/explore/" target="_blank" rel="noopener noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg" />
-      <img src="assets/activity-dark.svg" alt="0xBreadguy's last six months of GitHub contributions drawn in ASCII" width="100%" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <sub>Drawn with the same <code>·:-=+YCIFSA#@</code> ramp as <a href="https://bread.build/">bread.build</a> &middot; refreshed daily via GitHub Actions.</sub>
-</p>
