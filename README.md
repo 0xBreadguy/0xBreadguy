@@ -22,6 +22,7 @@
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
+| **[velvet](https://github.com/getvelvet/velvet)** | Free, self-hosted 4K HDR home cinema for Android TV, Fire TV, LG webOS, and any browser — Rust brain, sandboxed Wasm plugins, native Zig TV client. | `Rust` `Zig` `Wasm` |
 | **[dolly](https://github.com/0xBreadguy/dolly)** | Local 3D UI cinema stage and deterministic 4K 60fps renderer with real macro optics, RGB subpixels, synced audio, and MCP control. | `Zig` `GLES3/GL` `MCP` |
 | **[kiln](https://github.com/0xBreadguy/kiln)** | Standalone Zig + Clay + instanced GLES3/OpenGL UI micro-engine with deterministic headless EGL/CGL verification. | `Zig` `Clay` `SDL3` |
 | **[loupe](https://github.com/0xBreadguy/loupe)** | Live terminal dashboard and Omarchy bar widget for inspecting T3 Code agents and subagents. | `Rust` `TUI` `Omarchy` |
